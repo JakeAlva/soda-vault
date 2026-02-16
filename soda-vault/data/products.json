@@ -1,0 +1,22 @@
+[
+  {
+    "id": "md-trashed-apple-12oz",
+    "title": "Mountain Dew Trashed Apple (12 oz can)",
+    "price": 6.0,
+    "currency": "USD",
+    "status": "available",
+    "quantity": 1,
+    "brand": "Mountain Dew",
+    "type": "Can",
+    "notes": "Discontinued. Great for collectors. Message to claim.",
+    "tags": [
+      "trashed apple",
+      "discontinued"
+    ],
+    "images": [
+      "/uploads/sample-trashed-apple.png"
+    ],
+    "createdAt": "2026-02-16T22:39:22.170483Z",
+    "updatedAt": "2026-02-16T22:39:22.170498Z"
+  }
+]

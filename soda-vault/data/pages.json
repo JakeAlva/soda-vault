@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "pickup-shipping",
+    "title": "Pickup & Shipping",
+    "content": "<p><strong>Pickup:</strong> local meet-up by arrangement.</p><p><strong>Shipping:</strong> available on request. Buyer covers shipping.</p>"
+  },
+  {
+    "slug": "payments",
+    "title": "Payments",
+    "content": "<p>Accepted: Venmo, Cash App, Zelle, Apple Pay, cash.</p>"
+  }
+]
